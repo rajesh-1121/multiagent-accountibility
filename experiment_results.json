@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-12-14T17:47:14.128145",
+  "results": {
+    "tom": {
+      "metrics": {
+        "decision_attribution_rate": 0.98,
+        "explainability_score": 0.888,
+        "audit_completeness": 0.528,
+        "responsibility_accuracy": 0.844,
+        "avg_confidence": 0.81
+      },
+      "avg_execution_time_ms": 5985.8,
+      "total_tokens": 14682,
+      "num_trials": 25
+    },
+    "marl": {
+      "metrics": {
+        "decision_attribution_rate": 0.0,
+        "explainability_score": 0.443,
+        "audit_completeness": 0.696,
+        "responsibility_accuracy": 0.545,
+        "avg_confidence": 0.745
+      },
+      "avg_execution_time_ms": 5529.5,
+      "total_tokens": 9137,
+      "num_trials": 25
+    },
+    "hierarchical": {
+      "metrics": {
+        "decision_attribution_rate": 0.72,
+        "explainability_score": 0.742,
+        "audit_completeness": 0.604,
+        "responsibility_accuracy": 0.928,
+        "avg_confidence": 0.75
+      },
+      "avg_execution_time_ms": 5572.6,
+      "total_tokens": 9395,
+      "num_trials": 25
+    }
+  },
+  "total_tokens": 33214
+}

@@ -1,0 +1,5 @@
+# Mini MAS Accountability Research
+# Install: pip install -r requirements.txt
+
+groq>=0.12.0
+matplotlib>=3.7.0
